@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevBoard</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="bg-[#F4F7FF]" style="font-family:'Poppins', sans-serif;">
+
+    <header class="py-5">
+        <div class="max-w-7xl mx-auto px-6">
+            <nav class="bg-white rounded-xl shadow px-4 py-4 flex justify-between items-center">
+
+                <!-- logo and txt -->
+                <div id="dev-board-logo" class="flex items-center gap-2">
+                    <img src="./assets/logo.png" class="w-8 cursor-pointer">
+                    <h1 class="text-xl text-[#00303C] cursor-pointer">
+                        Dev<span class="font-bold">Board</span>
+                    </h1>
+                </div>
+
+                <!-- checkbox and theme btn -->
+                <div class="flex items-center gap-4">
+                    <div class="flex items-center gap-2 bg-gray-100 px-4 py-2 rounded-full">
+                        <img src="./assets/checkbox.png" class="w-5">
+                        <span id="count-increment" class="text-xl font-bold text-[#00303C]">23</span>
+                    </div>
+                    <div id="theme-btn" class="bg-gray-100 p-2 rounded-full cursor-pointer">
+                        <img src="./assets/theme-btn.png" class="w-8">
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+    <main class="max-w-7xl mx-auto px-6 pb-10 grid grid-cols-12 gap-6">
+        <section class="col-span-12 lg:col-span-9 bg-white rounded-2xl p-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
+
+                <!-- Task Assigned -->
+                <div class="md:col-span-1 bg-[#F4F7FF] rounded-xl p-4 flex items-center gap-4">
+                    <div class="bg-white w-14 h-14 rounded-full flex items-center justify-center">
+                        <img src="./assets/checkbox.png" class="w-6" alt="">
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-600">Task Assigned</p>
+                        <h2 id="task-count" class="text-2xl font-bold text-[#00303C]">06</h2>
+                    </div>
+                </div>
+
+                <!-- Discover (BIG CARD) -->
+                <div id="big-card" class="md:col-span-2 bg-gradient-to-r from-blue-600 to-indigo-400
+                 text-white rounded-xl p-5 flex items-center gap-4 cursor-pointer">
+                    <img src="./assets/board.png" class="w-10" alt="">
+                    <h2 class="font-semibold text-lg leading-snug">
+                        Discover Something <br> New Today!
+                    </h2>
+                </div>
+
+                <!-- Date -->
+                <div id="date-card" class="md:col-span-1 bg-[#F4F7FF] rounded-xl p-4 flex items-center gap-4">
+                    <div class="bg-white w-14 h-14 rounded-full flex items-center justify-center">
+                        <img src="./assets/calender.png" class="w-6" alt="">
+                    </div>
+                    <div id="current-date">
+                        <p class="text-sm text-gray-600">Wed ,</p>
+                        <h2 class="font-semibold">Jul 28 2025</h2>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== TASK GRID ===== -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- CARD  1-->
+                <div id="shopEase-card" class="bg-[#F4F7FF] rounded-xl p-5 flex flex-col h-full">
+                    <div>
+                        <p class="badge mb-2 px-4 py-5">Shop Ease</p>
+                        <h3 class="font-semibold text-lg">
+                            Fix Mobile Button Issue
+                        </h3>
+                        <p class="text-sm text-gray-500 my-3 text-justify">
+                            Fix Mobile Button Issue means fixing a button that doesn’t work
+                            or display properly on mobile devices.
+                        </p>
+                    </div>
+                    <div class="mt-auto">
+                        <hr class="my-4 border-dashed border-gray-300">
+                        <div class="flex justify-between items-center text-sm">
+                            <span>21 March 2025</span>
+                            <button id="shopEase-btn" class="btn btn-sm bg-blue-600 text-white">
+                                Completed
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD  2-->
+                <div id="cloudSync-card" class="bg-[#F4F7FF] rounded-xl p-5 flex flex-col h-full">
+                    <div>
+                        <p class="badge mb-2 px-4 py-5">Cloud Sync</p>
+                        <h3 class="font-semibold text-lg">
+                            Add Dark Mode
+                        </h3>
+                        <p class="text-sm text-gray-500 my-3 text-justify">
+                            Add Dark Mode means implementing a dark-themed interface to improve 
+                            usability and reduce eye strain, especially in low-light conditions.
+                        </p>
+                    </div>
+                    <div class="mt-auto">
+                        <hr class="my-4 border-dashed border-gray-300">
+                        <div class="flex justify-between items-center text-sm">
+                            <span>21 March 2025</span>
+                            <button id="cloudSync-btn" class="btn btn-sm bg-blue-600 text-white">
+                                Completed
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD  3-->
+                <div id="swiftPay-card" class="bg-[#F4F7FF] rounded-xl p-5 flex flex-col h-full">
+                    <div>
+                        <p class="badge mb-2 px-4 py-5">Swift Pay</p>
+                        <h3 class="font-semibold text-lg">
+                            Optimize Home page
+                        </h3>
+                        <p class="text-sm text-gray-500 my-3 text-justify">
+                        Optimize Home Page means improving the home page’s speed, 
+                        layout, and content to enhance performance and user experience.
+                        </p>
+                    </div>
+                    <div class="mt-auto">
+                        <hr class="my-4 border-dashed border-gray-300">
+                        <div class="flex justify-between items-center text-sm">
+                            <span>21 March 2025</span>
+                            <button id="swiftPay-btn" class="btn btn-sm bg-blue-600 text-white">
+                                Completed
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD  4-->
+                <div id="meta-card" class="bg-[#F4F7FF] rounded-xl p-5 flex flex-col h-full">
+                    <div>
+                        <p class="badge mb-2 px-4 py-5">Meta</p>
+                        <h3 class="font-semibold text-lg">
+                            Add new emoji 🤲
+                        </h3>
+                        <p class="text-sm text-gray-500 my-3 text-justify">
+                            adding a new emoji option to enhance expression and user interaction.
+                        </p>
+                    </div>
+                    <div class="mt-auto">
+                        <hr class="my-4 border-dashed border-gray-300">
+                        <div class="flex justify-between items-center text-sm">
+                            <span>21 March 2025</span>
+                            <button id="meta-btn" class="btn btn-sm bg-blue-600 text-white">
+                                Completed
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD  5-->
+                <div id="googleLLC-card" class="bg-[#F4F7FF] rounded-xl p-5 flex flex-col h-full">
+                    <div>
+                        <p class="badge mb-2 px-4 py-5">Google LLC</p>
+                        <h3 class="font-semibold text-lg">
+                            Integrate OpenAI API
+                        </h3>
+                        <p class="text-sm text-gray-500 my-3 text-justify">
+                            Integrate OpenAI API means connecting an application with OpenAI’s API to enable
+                             AI-powered features like text generation or chat.
+                        </p>
+                    </div>
+                    <div class="mt-auto">
+                        <hr class="my-4 border-dashed border-gray-300">
+                        <div class="flex justify-between items-center text-sm">
+                            <span>21 March 2025</span>
+                            <button id="googleLLC-btn" class="btn btn-sm bg-blue-600 text-white">
+                                Completed
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD  6-->
+                <div id="glassDoor-card" class="bg-[#F4F7FF] rounded-xl p-5 flex flex-col h-full">
+                    <div>
+                        <p class="badge mb-2 px-4 py-5">Glass Door</p>
+                        <h3 class="font-semibold text-lg">
+                           Improve Job searching
+                        </h3>
+                        <p class="text-sm text-gray-500 my-3 text-justify">
+                            Improve Job Searching means enhancing search accuracy and 
+                            filters to help users find relevant jobs more easily.
+                        </p>
+                    </div>
+                    <div class="mt-auto">
+                        <hr class="my-4 border-dashed border-gray-300">
+                        <div class="flex justify-between items-center text-sm">
+                            <span>21 March 2025</span>
+                            <button id="glassDoor-btn" class="btn btn-sm bg-blue-600 text-white">
+                                Completed
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Activity Log Card -->
+        <section class="col-span-12 lg:col-span-3 bg-white rounded-2xl p-6">
+            <div class="flex justify-center gap-2 items-center mb-4">
+                <img src="./assets/fi-sr-time-past.png" alt="">
+                <h2 class="font-semibold text-lg">Activity Log</h2>
+            </div>
+            <div class="justify-center items-center flex">
+                <button id="clear-history-btn" class="btn btn-sm bg-blue-600 text-white">Clear History</button>
+            </div>
+            <br>
+            <hr class="border-dashed mb-4">
+
+            <div id="task-history" class="space-y-4 text-sm text-gray-600">
+
+            </div>
+
+        </section>
+    </main>
+
+    <script src="./script/blog.js"></script>
+    <script src="./script/theme-btn-toggle.js"></script>
+    <script src="./script/taskComplete-card.js"></script>
+   
+</body>
+
+</html>

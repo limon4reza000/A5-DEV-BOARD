@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blog</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body class="bg-[#F4F7FF]" style="font-family:'Poppins', sans-serif;">
+    <header class="py-5">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- NAVBAR -->
+            <nav class="bg-white rounded-xl shadow px-6 py-4 flex justify-between items-center">
+
+                <!-- Left -->
+                <div class="flex items-center gap-2">
+                    <img src="./assets/logo.png" class="w-8 cursor-pointer">
+                    <h1 class="text-xl text-[#00303C] cursor-pointer">
+                        Dev<span class="font-bold">Board</span>
+                    </h1>
+                </div>
+
+                <!-- Right -->
+                <div class="flex items-center gap-4">
+                    <button id="back-toDesk-btn" class="btn bg-[#3752FD] text-white hover:bg-blue-700">Back to Desk</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 pb-10 gap-6">
+        <div class="text-center text-xl font-bold bg-white rounded-xl p-2">
+            <h1>Blogs</h1>
+        </div>
+        <!-- Question-1 -->
+        <section class="bg-white rounded-2xl p-6 mt-5">
+            <div>
+                <h2 class="font-bold">Question-1 : What are the different ways to select an element in to DOM?</h2>
+                <hr class="text-gray-200 mt-2">
+                <p class="mt-2">
+                    <h3>Different ways to select DOM elements:</h3>
+                    <span class="font-semibold">getElementById() :</span>  select by id. <br>
+                    <span class="font-semibold">getElementsByClassName() :</span>  select by class. <br>
+                    <span class="font-semibold">getElementsByTagName() :</span>  select by tag. <br>
+                    <span class="font-semibold">getElementsByName() :</span>  select by name attribute.<br>
+                    <span class="font-semibold">querySelector() :</span>  select first matching CSS selector. <br>
+                    <span class="font-semibold">querySelectorAll() :</span>  select all matching CSS selectors. <br>   
+                </p>
+            </div>
+        </section>
+
+        <!-- Question-2 -->
+        <section class="bg-white rounded-2xl p-6 mt-5">
+            <div>
+                <h2 class="font-bold">Question-2 : What is the difference between innerHTML, innerText and textContent?</h2>
+                <hr class="text-gray-200 mt-2">
+                <p class="mt-2">
+                    <h3>Difference between innerHTML, innerText, and textContent:</h3>
+                    <span class="font-semibold">innerHTML :</span>  returns HTML and text. <br>
+                    <span class="font-semibold">innerText :</span>  returns only visible text. <br>
+                    <span class="font-semibold">textContent :</span>  returns all text.   
+                </p>
+            </div>
+        </section>
+
+        <!-- Question-3 -->
+        <section class="bg-white rounded-2xl p-6 mt-5">
+            <div>
+                <h2 class="font-bold">Question-3 : What is event delegation in the DOM?</h2>
+                <hr class="text-gray-200 mt-2">
+                <p class="mt-2">
+                    Event delegation is a technique where a parent element handles events for its child elements using event bubbling, instead of adding event listeners to each child. 
+                </p>
+            </div>
+        </section>
+
+        <!-- Question-4 -->
+        <section class="bg-white rounded-2xl p-6 mt-5">
+            <div>
+                <h2 class="font-bold">Question-4 : What is event bubbling in the DOM?</h2>
+                <hr class="text-gray-200 mt-2">
+                <p class="mt-2">
+                    Event bubbling is when an event starts on the target element and then propagates upward through its parent elements in the DOM.  
+                </p>
+            </div>
+        </section>
+
+        <!-- Question-5 -->
+        <section class="bg-white rounded-2xl p-6 mt-5">
+            <div>
+                <h2 class="font-bold">Question-5 : How do you create, add, and remove elements using JavaScript?</h2>
+                <hr class="text-gray-200 mt-2">
+                <p class="mt-2">
+                    <h3 class="mb-2">Create, add, and remove elements in JavaScript:</h3>
+                        <p><span class="font-bold">Create: </span>const element = document.createElement("div");</p>
+                        <p><span class="font-bold">Add:</span> parent.appendChild(element);</p>
+                        <p><span class="font-bold">Remove:</span> element.remove(); <span>//or, parent.removeChild(element);
+                        </span></p>   
+                </p>
+            </div>
+        </section>
+    </main>
+    
+
+    <script src="./script/deskBtn.js"></script>
+</body>
+
+</html>
